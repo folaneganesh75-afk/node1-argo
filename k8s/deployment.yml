@@ -22,7 +22,7 @@ spec:
       containers:
         - name: node1
 
-          image: ganeshfolane75/node1:9b2a273f2745b9a965773becf9ce542f34957aaa
+          image: ganeshfolane75/node1:adf2c47fb7f397c1cb21795ca877f6c34a96fcc2
 
           imagePullPolicy: Always
 
